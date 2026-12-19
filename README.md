@@ -1,38 +1,38 @@
 # PS5 13.60 · Y2JB 与 Payload Manager 安装笔记
 
-本仓库记录一次在 **PS5 13.60** 上，从已破解的 WebKit Autoloader 环境出发，
-安装 Payload Manager 插件、补装 YouTube，最后切换到 Y2JB Autoloader 的完整过程。
-文档同时整理了一个可复用的 Agent Skill。
+这里记下一次 PS5 13.60 的实际安装：从已有的 WebKit Autoloader 和 Payload Manager
+起步，补齐 YouTube、把启动入口换成 Y2JB，最后把 GTA6 跑起来。顺手整理了一份可以
+复用的 Agent Skill。
 
-> 仅用于自己拥有的主机。安装 ELF、内核补丁或修改系统数据库都有风险；请先读
+> 只在自己的主机上操作。安装 ELF、加载内核补丁、改系统数据库都有风险，请先读
 > [安全与已知风险](docs/FULL-WALKTHROUGH.md#安全与已知风险)。
 
-## 结果
+## 最后是什么样
 
-- **最终入口**：重启 → 打开主屏幕 **YouTube** → Y2JB v1.2.0 启动
-  Payload Manager 0.6.6 → 按清单自动加载 5 个 payload
-- **最后一次实测**：`state=done, total=5, successful=5, failed=0, outcomes=sssss`
-- **YouTube**：`PPSA01650`，`v01.000.030`，更新已被 YT-Blocker 拦截
-- **系统语言**：简体中文（Syslang zh-Hans）
-- **未自动启用**：PS4Mount v0.8.0（README 有休息模式损坏数据库的警告）
-- **GTA6**：按正确顺序安装后，`PPSA38500` 01.002.001 已在本机成功启动；见
+- 重启后打开主屏幕的 **YouTube**，Y2JB v1.2.0 会启动 Payload Manager 0.6.6，
+  再按固定顺序拉起 5 个 payload
+- 最近一次重启实测：`state=done, total=5, successful=5, failed=0, outcomes=sssss`
+- YouTube 是 `PPSA01650` `v01.000.030`，YT-Blocker 拦住了更新
+- 系统语言是简体中文（Syslang zh-Hans）
+- PS4Mount v0.8.0 只上传，没自动启用。它的 README 写着休眠会损坏数据库
+- GTA6 `PPSA38500` 01.002.001 已在本机跑起来，见
   [GTA6 13.60 安装与缓存排查](docs/GTA6-13.60.md)
-- **最初诱因（用户复盘）**：主机在联网模式下从有线切到 Wi‑Fi，但无线网络没有
-  配置好，Y2JB 随即报错；之后才出现 YouTube 状态不完整、重装与缓存异常等一系列问题
+- 事情的起点（机主补充）：主机在联网模式下从网线换成 Wi‑Fi，Wi‑Fi 没配好，
+  Y2JB 随即报错。之后才出现 YouTube 状态不完整、重装和缓存异常等问题
 
 运行状态记录见 [ps5-payloads/INSTALL-STATUS.md](ps5-payloads/INSTALL-STATUS.md)，
 下载来源与 SHA-256 见 [ps5-payloads/manifest.json](ps5-payloads/manifest.json)。
 
-## 快速流程
+## 流程概览
 
-1. 进入已有的 Payload Manager（本机从 WebKit Autoloader 进入），先读取版本、
+1. 从已有的 Payload Manager 开始（这台机器当时是通过 WebKit Autoloader 进来的）。先读版本、
    `get_config`、`list_payloads`、`processes_list`。
-2. 在电脑端下载并校验各 GitHub release 文件——主机本身没有可用 DNS。
-3. 用 Payload Manager 的 Upload 接口上传 `.elf`，按顺序运行：
+2. 主机当时解析不了域名。各项目的 release 文件在电脑上下载，SHA-256 校验后再传。
+3. 用 Payload Manager 的 Upload 接口上传 ELF，按这个顺序运行：
    `kstuff-ng → Kraken Mount → PS5Upload → Web File Manager → Syslang`。
 4. 用 Web File Manager 把 7zip helper 放到 `/data/wfm/wfm-7zip-helper.elf`。
-5. 更新 WebKit Autoloader 并重启，让新版本生效。
-6. 13.60 还没有 YouTube：安装索尼的 **PPSA01650 v01.000.030**，再把 Y2JB
+5. 更新 WebKit Autoloader，重启让新版本生效。
+6. 当时系统里还没有 YouTube。先安装索尼的 **PPSA01650 v01.000.030**，再把 Y2JB
    v1.2.0 的 `download0.dat` 放到 `/user/download/PPSA01650/`。
 7. 备份 `app.db` / `appinfo.db` / 两个 `param.json` 后运行 YT-Blocker。
 8. 把自动加载清单写入 Payload Manager 配置，重启并启动 YouTube 验证。
@@ -40,16 +40,16 @@
    不要装 80 MB 的 9.xx 降级包；缓存异常时按
    [GTA6 追加文档](docs/GTA6-13.60.md) 清掉 GTA6 专属 Kraken 缓存。
 
-完整原因、接口、失败分支与验证命令见
+每一步为什么这样做、接口怎么调、哪里踩过坑，见
 [docs/FULL-WALKTHROUGH.md](docs/FULL-WALKTHROUGH.md)。
 
 ## 可复用 Agent Skill
 
 [skills/ps5-y2jb-setup/SKILL.md](skills/ps5-y2jb-setup/SKILL.md)
 
-它面向“给一个能访问 Payload Manager 的局域网 PS5，检查或完成 Y2JB + 插件安装”
-这样的任务，包含前置检查、上传顺序、autoload 格式、YouTube PKG 的校验来源、
-验证条件与危险操作的 pause/gate。
+这份 Skill 给后续的 agent 用：拿到一个能访问 Payload Manager 的局域网 PS5 后，
+按它完成 Y2JB、插件和 YouTube 的安装或排查。里面有前置检查、上传顺序、autoload
+格式、YouTube PKG 的来源、验证条件，以及哪些危险操作要先停下来问人。
 
 ## 仓库内容
 
@@ -76,8 +76,6 @@
 - [itsPLK/ps5-y2jb-autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) — 使用的 Y2JB Autoloader
 - [itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) — 原启动入口，更新到 v0.9.0
 - [itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) — 插件管理与 autoload
-- 事件复盘采用机主补充的事故起因：联网模式下有线切换 Wi‑Fi、无线配置未完成，
-  导致 Y2JB 报错，后续才进入重装与排障
 - 其余 payload 与版本链接见 [manifest.json](ps5-payloads/manifest.json)
 - YouTube PKG 的 Sony CDN URL 与 pinned hashes 来自
   [jamesst20/ps5-y2jb-installer](https://github.com/jamesst20/ps5-y2jb-installer) 的
