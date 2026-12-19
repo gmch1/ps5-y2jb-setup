@@ -63,6 +63,17 @@ local/syslang-zh-hans
 
 以后每次重启，进入主屏幕后直接启动 **YouTube** 即可触发 Y2JB；如果不使用 Y2JB，也可以启动更新后的 WebKit Autoloader。两者只要不启动，主机就只是普通未破解状态。
 
+## 追加：GTA6（PPSA38500）
+
+2026-12-19 后续验证，`Grand Theft Auto VI` 01.002.001 已在本机 13.60 上成功启动，
+运行配置为 kstuff-ng v1.05 + Kraken Mount v0.5.1。需要按以下顺序安装：
+**221 GB 本体 → `onix_patched` 752 MB 修复补丁 → DLC（可选）**。
+80 MB 的 `[Grand Theft Auto VI]-[PPSA38500].pkg` 是 9.xx 降级包，13.60 不装。
+装错后曾把 220 GB 本体覆盖成 80 MB；整款删除并重装正确组合后恢复。
+之后停止 Kraken、删除 `/data/krakenmount/caches/PPSA38500`、重启 Kraken 让它
+从 `/user/app/PPSA38500` 重建缓存（1.7 秒）→ 启动成功。
+详细记录见 [docs/GTA6-13.60.md](../docs/GTA6-13.60.md)。
+
 ## 本机备份
 
 以下文件只保存在操作电脑的本地工作目录中，**没有提交到 Git**（数据库与状态快照可能含主机数据）：

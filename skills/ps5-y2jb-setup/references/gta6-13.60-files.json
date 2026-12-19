@@ -1,0 +1,58 @@
+{
+  "title_id": "PPSA38500",
+  "name": "Grand Theft Auto VI",
+  "firmware": "13.60",
+  "verified_version": "01.002.001",
+  "verified_runtime": {
+    "y2jb": "v1.2.0",
+    "kstuff": "kstuff-ng v1.05",
+    "kraken_mount": "v0.5.1",
+    "extra_fpkg_plugin": null
+  },
+  "install_order": [
+    "base",
+    "onix_patched",
+    "dlc"
+  ],
+  "files": {
+    "base": {
+      "filename": "Grand Theft Auto VI [PPSA38500] [v01.002].pkg",
+      "size": 221028009318,
+      "content_version": "01.002.001",
+      "required_system_software_version": "0x1200000000000000"
+    },
+    "onix_patched": {
+      "filename": "Grand Theft Auto VI [PPSA38500] [v01.002]_onix_patched.pkg",
+      "size": 788876452,
+      "content_version": "01.002.001",
+      "note": "Community repair patch. Not Sony-signed. Obtain from a trusted source."
+    },
+    "dlc": [
+      {
+        "filename": "EP1004-PPSA38500_00-00000000PREORDER.pkg",
+        "size": 665137
+      },
+      {
+        "filename": "EP1004-PPSA38500_00-0000PROMOTRACKER.pkg",
+        "size": 665085
+      }
+    ],
+    "do_not_install_on_13_60": {
+      "filename": "[Grand Theft Auto VI]-[PPSA38500].pkg",
+      "size": 80685579,
+      "required_system_software_version": "0x0900000000000000",
+      "note": "9.xx downgrade package found in a PS5/PS5 Pro downgrade folder. Installing it after the base replaces the 220 GB base record with this small package."
+    }
+  },
+  "verified_after_install": {
+    "app_dir": "/user/app/PPSA38500",
+    "app_pkg_size": 220640968704,
+    "app_db_size": 221884776448,
+    "app_db_content_version": "01.002.001"
+  },
+  "stale_cache": {
+    "path": "/data/krakenmount/caches/PPSA38500",
+    "safe_delete_when": "No eboot.bin is running and Kraken Mount has been stopped gracefully."
+  },
+  "source_note": "Field values were read from the console's WFM /api/pkg-info and app.db after the verified 2026-12-19 install."
+}

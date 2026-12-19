@@ -188,9 +188,42 @@ screen. Wait 20–30 s. On a successful Y2JB run:
 If a payload fails: capture `autoload_status.outcomes`, `processes_list`, PM `/log`,
 and the payload's own log before changing anything. Do not blindly rerun an installer.
 
+## Optional: GTA6 (PPSA38500) on 13.60
+
+The FPKG capability is already in kstuff-ng; do not look for a separate
+"FPKG" plugin. The verified 13.60 configuration was kstuff-ng v1.05 with
+Kraken Mount v0.5.1 running. Use the correct package order:
+
+1. PS5 Package Installer: 221 GB base
+   `Grand Theft Auto VI [PPSA38500] [v01.002].pkg`
+2. `Grand Theft Auto VI [PPSA38500] [v01.002]_onix_patched.pkg`
+   (788876452 bytes, the ~752 MB repair patch)
+3. DLC packages last (optional for starting the game)
+
+Do **not** install `[Grand Theft Auto VI]-[PPSA38500].pkg` (80685579 bytes) after
+the base on 13.60: it is the 9.xx downgrade, has the same base content version, and
+replaces the 220 GB record with the small package. The symptom is
+`/user/app/PPSA38500/app.pkg` dropping from 220640968704 to 80543744 bytes and
+`#_size` becoming ~713 MB. If that happened, delete the WHOLE title and redo base
+→ onix_patched → DLC.
+
+If the install is correct but Kraken has a stale GTA6 cache (`cache stale` or
+`copy ... /user/app/PPSA38500/sce_sys: No such file or directory` after a botched
+install), first make sure no `eboot.bin` is running, then stop Kraken gracefully
+with `POST :8097/api/quit` body `shutdown`, delete ONLY
+`/data/krakenmount/caches/PPSA38500` through WFM, relaunch `local/kraken-mount`
+via PM, and wait for `kstuff probe: answered` / `cache built` in `kraken.log`.
+Do not delete `/user/app/PPSA38500` or the game PKG as part of cache cleanup.
+
+See [docs/GTA6-13.60.md](../../docs/GTA6-13.60.md) for the recorded verification
+and the community reports (including kstuff-ng issue #56 / GTA6 01.002.002). The
+locked file roles and sizes are in
+[references/gta6-13.60-files.json](references/gta6-13.60-files.json).
+
 ## Handy references
 
 - [Full walkthrough](../../docs/FULL-WALKTHROUGH.md)
+- [GTA6 13.60 notes](../../docs/GTA6-13.60.md)
 - [API notes](../../docs/API-NOTES.md)
 - [13.60 YouTube metadata](references/youtube-1.000.030.json)
 - [Release manifest](../../ps5-payloads/manifest.json)

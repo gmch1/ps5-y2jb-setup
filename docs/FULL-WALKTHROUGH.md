@@ -309,6 +309,7 @@ state=done, total=5, done=5, successful=5, failed=0, outcomes=sssss
 
 - [INSTALL-STATUS.md](../ps5-payloads/INSTALL-STATUS.md)
 - [API-NOTES.md](API-NOTES.md)
+- [GTA6 在 13.60 的安装与缓存排查](GTA6-13.60.md)
 - [manifest.json](../ps5-payloads/manifest.json)
 - [YouTube 锁定元数据](../skills/ps5-y2jb-setup/references/youtube-1.000.030.json)
 - [Agent Skill](../skills/ps5-y2jb-setup/SKILL.md)

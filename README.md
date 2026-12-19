@@ -15,6 +15,8 @@
 - **YouTube**：`PPSA01650`，`v01.000.030`，更新已被 YT-Blocker 拦截
 - **系统语言**：简体中文（Syslang zh-Hans）
 - **未自动启用**：PS4Mount v0.8.0（README 有休息模式损坏数据库的警告）
+- **GTA6**：按正确顺序安装后，`PPSA38500` 01.002.001 已在本机成功启动；见
+  [GTA6 13.60 安装与缓存排查](docs/GTA6-13.60.md)
 
 运行状态记录见 [ps5-payloads/INSTALL-STATUS.md](ps5-payloads/INSTALL-STATUS.md)，
 下载来源与 SHA-256 见 [ps5-payloads/manifest.json](ps5-payloads/manifest.json)。
@@ -32,6 +34,9 @@
    v1.2.0 的 `download0.dat` 放到 `/user/download/PPSA01650/`。
 7. 备份 `app.db` / `appinfo.db` / 两个 `param.json` 后运行 YT-Blocker。
 8. 把自动加载清单写入 Payload Manager 配置，重启并启动 YouTube 验证。
+9. 如果要运行 GTA6：依次安装 **221 GB 本体 → `onix_patched` 752 MB 补丁 → DLC**。
+   不要装 80 MB 的 9.xx 降级包；缓存异常时按
+   [GTA6 追加文档](docs/GTA6-13.60.md) 清掉 GTA6 专属 Kraken 缓存。
 
 完整原因、接口、失败分支与验证命令见
 [docs/FULL-WALKTHROUGH.md](docs/FULL-WALKTHROUGH.md)。
@@ -50,6 +55,7 @@
 | --- | --- |
 | [docs/FULL-WALKTHROUGH.md](docs/FULL-WALKTHROUGH.md) | 全流程、接口说明、分支与故障排查 |
 | [docs/API-NOTES.md](docs/API-NOTES.md) | Payload Manager / Web File Manager 的已用接口速查 |
+| [docs/GTA6-13.60.md](docs/GTA6-13.60.md) | GTA6 的文件、正确安装顺序、80 MB 包误装排雷与缓存重建 |
 | [skills/ps5-y2jb-setup/](skills/ps5-y2jb-setup/) | 可复用 Agent Skill 与 13.60 的锁定元数据 |
 | [ps5-payloads/INSTALL-STATUS.md](ps5-payloads/INSTALL-STATUS.md) | 本次安装的最终状态 |
 | [ps5-payloads/manifest.json](ps5-payloads/manifest.json) | 官方 release 下载 URL、tag、SHA-256、大小 |
