@@ -17,6 +17,8 @@
 - **未自动启用**：PS4Mount v0.8.0（README 有休息模式损坏数据库的警告）
 - **GTA6**：按正确顺序安装后，`PPSA38500` 01.002.001 已在本机成功启动；见
   [GTA6 13.60 安装与缓存排查](docs/GTA6-13.60.md)
+- **最初诱因（用户复盘）**：主机在联网模式下从有线切到 Wi‑Fi，但无线网络没有
+  配置好，Y2JB 随即报错；之后才出现 YouTube 状态不完整、重装与缓存异常等一系列问题
 
 运行状态记录见 [ps5-payloads/INSTALL-STATUS.md](ps5-payloads/INSTALL-STATUS.md)，
 下载来源与 SHA-256 见 [ps5-payloads/manifest.json](ps5-payloads/manifest.json)。
@@ -74,6 +76,8 @@
 - [itsPLK/ps5-y2jb-autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) — 使用的 Y2JB Autoloader
 - [itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) — 原启动入口，更新到 v0.9.0
 - [itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) — 插件管理与 autoload
+- 事件复盘采用机主补充的事故起因：联网模式下有线切换 Wi‑Fi、无线配置未完成，
+  导致 Y2JB 报错，后续才进入重装与排障
 - 其余 payload 与版本链接见 [manifest.json](ps5-payloads/manifest.json)
 - YouTube PKG 的 Sony CDN URL 与 pinned hashes 来自
   [jamesst20/ps5-y2jb-installer](https://github.com/jamesst20/ps5-y2jb-installer) 的

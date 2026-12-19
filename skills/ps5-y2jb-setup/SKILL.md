@@ -30,6 +30,10 @@ has not been checked against a pinned release manifest.
 - The PS5 may have no working DNS. If `/repository_payloads` shows `error=true` and
   `Could not resolve hostname`, download on the workstation and upload locally.
 - Always read the current state first. Never infer success from a started request.
+- If Y2JB worked before a network change and then failed, restore a known-good network
+  first. In the recorded incident, switching from wired Ethernet to a misconfigured
+  Wi-Fi while online made Y2JB error and led to a chain of missing-app / reinstall
+  problems. Do not start by reinstalling payloads.
 
 ## 1. Read state first
 
