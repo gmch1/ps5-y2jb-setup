@@ -1,0 +1,16 @@
+# macOS / Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local-only PS5 downloads, extracted artifacts, console databases and snapshots.
+# Keep only the two publishable metadata/report files.
+ps5-payloads/**
+!ps5-payloads/INSTALL-STATUS.md
+!ps5-payloads/manifest.json
+
+# Anything temporary created while running the local helpers
+*.part
+*.tmp
+*.log

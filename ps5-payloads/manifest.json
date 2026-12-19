@@ -1,0 +1,517 @@
+{
+  "releases": [
+    {
+      "folder": "y2jb",
+      "repo": "itsPLK/ps5-y2jb-autoloader",
+      "tag": "v1.2.0-b8ac3b3",
+      "name": "v1.2.0",
+      "published_at": "2026-12-08T11:02:49Z",
+      "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/tag/v1.2.0-b8ac3b3",
+      "assets": [
+        {
+          "folder": "y2jb",
+          "name": "download0.dat",
+          "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/download/v1.2.0-b8ac3b3/download0.dat",
+          "github_digest": "sha256:1df344ca45c24b7116cb11f6fe7328e974e898667395c1008edf03dcd2557ba2",
+          "path": "ps5-payloads/y2jb/download0.dat",
+          "sha256": "1df344ca45c24b7116cb11f6fe7328e974e898667395c1008edf03dcd2557ba2",
+          "size": 336789504
+        },
+        {
+          "folder": "y2jb",
+          "name": "y2jb_update.zip",
+          "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/download/v1.2.0-b8ac3b3/y2jb_update.zip",
+          "github_digest": "sha256:69bef2c569fc72e49b1a01ee45e6ed0b072e277880181d927e5a0232e7d6cf97",
+          "path": "ps5-payloads/y2jb/y2jb_update.zip",
+          "sha256": "69bef2c569fc72e49b1a01ee45e6ed0b072e277880181d927e5a0232e7d6cf97",
+          "size": 1407714
+        }
+      ]
+    },
+    {
+      "folder": "webkit",
+      "repo": "itsPLK/ps5-webkit-autoloader",
+      "tag": "v0.9.0",
+      "name": "v0.9.0",
+      "published_at": "2026-12-07T17:53:09Z",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.0",
+      "assets": [
+        {
+          "folder": "webkit",
+          "name": "webkit-autoloader-host_v0.9.0.py",
+          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-host_v0.9.0.py",
+          "github_digest": "sha256:bd0826e3fc5e60ba96d5119a27bab6ce1c4e9985b37d5712c755d40598d2d9d0",
+          "path": "ps5-payloads/webkit/webkit-autoloader-host_v0.9.0.py",
+          "sha256": "bd0826e3fc5e60ba96d5119a27bab6ce1c4e9985b37d5712c755d40598d2d9d0",
+          "size": 2881400
+        },
+        {
+          "folder": "webkit",
+          "name": "webkit-autoloader-installer_v0.9.0.elf",
+          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+          "github_digest": "sha256:64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+          "path": "ps5-payloads/webkit/webkit-autoloader-installer_v0.9.0.elf",
+          "sha256": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+          "size": 1819904
+        }
+      ]
+    },
+    {
+      "folder": "kstuff-ng",
+      "repo": "EchoStretch/kstuff-ng",
+      "tag": "v1.05",
+      "name": "Kstuff-NG v1.05",
+      "published_at": "2026-12-16T07:09:44Z",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.05",
+      "assets": [
+        {
+          "folder": "kstuff-ng",
+          "name": "kstuff.elf",
+          "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+          "github_digest": "sha256:9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+          "path": "ps5-payloads/kstuff-ng/kstuff.elf",
+          "sha256": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+          "size": 2004280
+        },
+        {
+          "folder": "kstuff-ng",
+          "name": "kstuff.elf.sha256",
+          "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf.sha256",
+          "github_digest": "sha256:47fe4cac9b95e9b9eab0dd922b7c18c4794b04f9f2d5aa2b49f0a83d89beb05a",
+          "path": "ps5-payloads/kstuff-ng/kstuff.elf.sha256",
+          "sha256": "47fe4cac9b95e9b9eab0dd922b7c18c4794b04f9f2d5aa2b49f0a83d89beb05a",
+          "size": 77
+        }
+      ]
+    },
+    {
+      "folder": "kraken-mount",
+      "repo": "quer3q/kraken-mount",
+      "tag": "v0.5.1",
+      "name": "v0.5.1",
+      "published_at": "2026-12-14T15:24:34Z",
+      "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.5.1",
+      "assets": [
+        {
+          "folder": "kraken-mount",
+          "name": "SHA256SUMS",
+          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/SHA256SUMS",
+          "github_digest": "sha256:9e6a44346dad21a0cfe718e06635b4c34a02a5d82c877a2df02fec033d25ba01",
+          "path": "ps5-payloads/kraken-mount/SHA256SUMS",
+          "sha256": "9e6a44346dad21a0cfe718e06635b4c34a02a5d82c877a2df02fec033d25ba01",
+          "size": 83
+        },
+        {
+          "folder": "kraken-mount",
+          "name": "kraken-mount.elf",
+          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+          "github_digest": "sha256:7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+          "path": "ps5-payloads/kraken-mount/kraken-mount.elf",
+          "sha256": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+          "size": 6439880
+        },
+        {
+          "folder": "kraken-mount",
+          "name": "payloads.json",
+          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/payloads.json",
+          "github_digest": "sha256:3e1ed079130c2b63178e81f55cb824a1100342419dca6cd8f96e970cece736c6",
+          "path": "ps5-payloads/kraken-mount/payloads.json",
+          "sha256": "3e1ed079130c2b63178e81f55cb824a1100342419dca6cd8f96e970cece736c6",
+          "size": 818
+        }
+      ]
+    },
+    {
+      "folder": "ps4mount",
+      "repo": "gasb07/ps4mount",
+      "tag": "v0.8.0",
+      "name": "PS4Mount 0.8.0",
+      "published_at": "2026-11-13T21:24:31Z",
+      "url": "https://github.com/gasb07/ps4mount/releases/tag/v0.8.0",
+      "assets": [
+        {
+          "folder": "ps4mount",
+          "name": "ps4mount.elf",
+          "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf",
+          "github_digest": "sha256:2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
+          "path": "ps5-payloads/ps4mount/ps4mount.elf",
+          "sha256": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
+          "size": 1551472
+        },
+        {
+          "folder": "ps4mount",
+          "name": "ps4mount.elf.sha256",
+          "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf.sha256",
+          "github_digest": "sha256:b9347b2973fd43045356b0e85010e69945a3aed3b09de74c89198c9ec0a43815",
+          "path": "ps5-payloads/ps4mount/ps4mount.elf.sha256",
+          "sha256": "b9347b2973fd43045356b0e85010e69945a3aed3b09de74c89198c9ec0a43815",
+          "size": 79
+        }
+      ]
+    },
+    {
+      "folder": "syslang",
+      "repo": "owendswang/ps5-syslang",
+      "tag": "v0.3",
+      "name": "Improved stability",
+      "published_at": "2026-10-18T16:22:59Z",
+      "url": "https://github.com/owendswang/ps5-syslang/releases/tag/v0.3",
+      "assets": [
+        {
+          "folder": "syslang",
+          "name": "syslang-ar-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-ar-v0.3.elf",
+          "github_digest": "sha256:71293a7c3eb22dff1dc63ac83aea92e03f66af18ccb48bda17229d58fa1de38c",
+          "path": "ps5-payloads/syslang/syslang-ar-v0.3.elf",
+          "sha256": "71293a7c3eb22dff1dc63ac83aea92e03f66af18ccb48bda17229d58fa1de38c",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-cs-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-cs-v0.3.elf",
+          "github_digest": "sha256:b66dc61ab7a316fe32905fc12f4e07f94ac74d8c54e620527be121f039c79d8f",
+          "path": "ps5-payloads/syslang/syslang-cs-v0.3.elf",
+          "sha256": "b66dc61ab7a316fe32905fc12f4e07f94ac74d8c54e620527be121f039c79d8f",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-da-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-da-v0.3.elf",
+          "github_digest": "sha256:0f7edc3130102781162fe6357fcd4d4beaebc2fc1f70d847dd5c80611f51d467",
+          "path": "ps5-payloads/syslang/syslang-da-v0.3.elf",
+          "sha256": "0f7edc3130102781162fe6357fcd4d4beaebc2fc1f70d847dd5c80611f51d467",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-de-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-de-v0.3.elf",
+          "github_digest": "sha256:f28514256f24b117a91c442fea9541d5c6cf28861a9f73826f527ca3622aade4",
+          "path": "ps5-payloads/syslang/syslang-de-v0.3.elf",
+          "sha256": "f28514256f24b117a91c442fea9541d5c6cf28861a9f73826f527ca3622aade4",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-el-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-el-v0.3.elf",
+          "github_digest": "sha256:e4b347a7c963ee701786cf38a6bdf97ed2dcb77f8a437cb1cecfcbfb2403a086",
+          "path": "ps5-payloads/syslang/syslang-el-v0.3.elf",
+          "sha256": "e4b347a7c963ee701786cf38a6bdf97ed2dcb77f8a437cb1cecfcbfb2403a086",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-en-GB-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-en-GB-v0.3.elf",
+          "github_digest": "sha256:736d19522ee4655216fa168dfa66af707b3180ec569c63b8eed7fe0258496ec0",
+          "path": "ps5-payloads/syslang/syslang-en-GB-v0.3.elf",
+          "sha256": "736d19522ee4655216fa168dfa66af707b3180ec569c63b8eed7fe0258496ec0",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-en-US-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-en-US-v0.3.elf",
+          "github_digest": "sha256:ad76285422965763a08ff63e000bf7af07eea38baf37f58c4dad99a8c610fec0",
+          "path": "ps5-payloads/syslang/syslang-en-US-v0.3.elf",
+          "sha256": "ad76285422965763a08ff63e000bf7af07eea38baf37f58c4dad99a8c610fec0",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-es-419-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-es-419-v0.3.elf",
+          "github_digest": "sha256:3ee1ff6425c17ba944c63ca6c2aadf634c26bb8e677ccbb4a59c56d46f8a8c0f",
+          "path": "ps5-payloads/syslang/syslang-es-419-v0.3.elf",
+          "sha256": "3ee1ff6425c17ba944c63ca6c2aadf634c26bb8e677ccbb4a59c56d46f8a8c0f",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-es-ES-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-es-ES-v0.3.elf",
+          "github_digest": "sha256:1afd86c62ab673bf94c2d1755ce2227b44625cfa5682acd2a2d7e6d9971e0c57",
+          "path": "ps5-payloads/syslang/syslang-es-ES-v0.3.elf",
+          "sha256": "1afd86c62ab673bf94c2d1755ce2227b44625cfa5682acd2a2d7e6d9971e0c57",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-fi-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-fi-v0.3.elf",
+          "github_digest": "sha256:a190fff06018b484859588975582a9170f3332f1d96506a2ddae803285a03459",
+          "path": "ps5-payloads/syslang/syslang-fi-v0.3.elf",
+          "sha256": "a190fff06018b484859588975582a9170f3332f1d96506a2ddae803285a03459",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-fr-CA-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-fr-CA-v0.3.elf",
+          "github_digest": "sha256:2169b5ca89fccbd1af6205cc1c81ab03c393e47c4149e5fb0f67d66d9709f438",
+          "path": "ps5-payloads/syslang/syslang-fr-CA-v0.3.elf",
+          "sha256": "2169b5ca89fccbd1af6205cc1c81ab03c393e47c4149e5fb0f67d66d9709f438",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-fr-FR-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-fr-FR-v0.3.elf",
+          "github_digest": "sha256:16912d2a43d55133a81ea2cddff2b6f0a61ae00978fe895116ed59109a38a4f4",
+          "path": "ps5-payloads/syslang/syslang-fr-FR-v0.3.elf",
+          "sha256": "16912d2a43d55133a81ea2cddff2b6f0a61ae00978fe895116ed59109a38a4f4",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-hu-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-hu-v0.3.elf",
+          "github_digest": "sha256:f43ddfa6fca46b1be6d0fb7943c9ac0615a8ae9247e6b5f9f61be8a859104fd3",
+          "path": "ps5-payloads/syslang/syslang-hu-v0.3.elf",
+          "sha256": "f43ddfa6fca46b1be6d0fb7943c9ac0615a8ae9247e6b5f9f61be8a859104fd3",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-in-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-in-v0.3.elf",
+          "github_digest": "sha256:629ff07e7f4ab2eceda04ebe0564353af2e518cfcae38c0ab208116eed01b61c",
+          "path": "ps5-payloads/syslang/syslang-in-v0.3.elf",
+          "sha256": "629ff07e7f4ab2eceda04ebe0564353af2e518cfcae38c0ab208116eed01b61c",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-it-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-it-v0.3.elf",
+          "github_digest": "sha256:239cfbd96d1f17b5171e5ac1adb868fbc9b257b55858610a8f44a3aec99fd213",
+          "path": "ps5-payloads/syslang/syslang-it-v0.3.elf",
+          "sha256": "239cfbd96d1f17b5171e5ac1adb868fbc9b257b55858610a8f44a3aec99fd213",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-ja-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-ja-v0.3.elf",
+          "github_digest": "sha256:21a296d5eb39fe7df9f4e140cd8f58327bbb0ce942c2d0aadc72aa2ae182cb9b",
+          "path": "ps5-payloads/syslang/syslang-ja-v0.3.elf",
+          "sha256": "21a296d5eb39fe7df9f4e140cd8f58327bbb0ce942c2d0aadc72aa2ae182cb9b",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-ko-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-ko-v0.3.elf",
+          "github_digest": "sha256:0a5f84e48c3752088a4f5c2922fdf1a46d63c4607ce1a30a9d968ab975cf92ff",
+          "path": "ps5-payloads/syslang/syslang-ko-v0.3.elf",
+          "sha256": "0a5f84e48c3752088a4f5c2922fdf1a46d63c4607ce1a30a9d968ab975cf92ff",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-nl-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-nl-v0.3.elf",
+          "github_digest": "sha256:d96606050d35a1a577cb6f3884aae0a0ee7daca5ed50114676a95b13613ef6e0",
+          "path": "ps5-payloads/syslang/syslang-nl-v0.3.elf",
+          "sha256": "d96606050d35a1a577cb6f3884aae0a0ee7daca5ed50114676a95b13613ef6e0",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-no-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-no-v0.3.elf",
+          "github_digest": "sha256:383c732938b885cfb1636c264752f8a931881187acc58757cff4603f8c783701",
+          "path": "ps5-payloads/syslang/syslang-no-v0.3.elf",
+          "sha256": "383c732938b885cfb1636c264752f8a931881187acc58757cff4603f8c783701",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-pl-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-pl-v0.3.elf",
+          "github_digest": "sha256:f8d7f5c445e795cb696f264e6248fa0fd3a2d2129ff213fc21df45d6ed2a6665",
+          "path": "ps5-payloads/syslang/syslang-pl-v0.3.elf",
+          "sha256": "f8d7f5c445e795cb696f264e6248fa0fd3a2d2129ff213fc21df45d6ed2a6665",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-pt-BR-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-pt-BR-v0.3.elf",
+          "github_digest": "sha256:ad38cc47e1450776bfaac0bb8d473b227a4a245e8c9dc1788415382a0be509dd",
+          "path": "ps5-payloads/syslang/syslang-pt-BR-v0.3.elf",
+          "sha256": "ad38cc47e1450776bfaac0bb8d473b227a4a245e8c9dc1788415382a0be509dd",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-pt-PT-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-pt-PT-v0.3.elf",
+          "github_digest": "sha256:54bc3656928af89101c31def7395b5276cc70cab416ab7182292e13098efb4e0",
+          "path": "ps5-payloads/syslang/syslang-pt-PT-v0.3.elf",
+          "sha256": "54bc3656928af89101c31def7395b5276cc70cab416ab7182292e13098efb4e0",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-ro-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-ro-v0.3.elf",
+          "github_digest": "sha256:7ecb66b98b8780fdc95bedb85e0b64a357efb8327e5c6c1dbddeb33813495396",
+          "path": "ps5-payloads/syslang/syslang-ro-v0.3.elf",
+          "sha256": "7ecb66b98b8780fdc95bedb85e0b64a357efb8327e5c6c1dbddeb33813495396",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-ru-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-ru-v0.3.elf",
+          "github_digest": "sha256:441302c35d8c8f7ba0beb1e6bc777206436c73768c45ff27c586bd279f12a533",
+          "path": "ps5-payloads/syslang/syslang-ru-v0.3.elf",
+          "sha256": "441302c35d8c8f7ba0beb1e6bc777206436c73768c45ff27c586bd279f12a533",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-sv-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-sv-v0.3.elf",
+          "github_digest": "sha256:7f1d604814f9b65af846e1de1dd640b743e02ebf14b11af477844525fd54f195",
+          "path": "ps5-payloads/syslang/syslang-sv-v0.3.elf",
+          "sha256": "7f1d604814f9b65af846e1de1dd640b743e02ebf14b11af477844525fd54f195",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-th-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-th-v0.3.elf",
+          "github_digest": "sha256:bfbe862a0683d65911d0679acc0303f7236367e27693cf14a3066733757bd435",
+          "path": "ps5-payloads/syslang/syslang-th-v0.3.elf",
+          "sha256": "bfbe862a0683d65911d0679acc0303f7236367e27693cf14a3066733757bd435",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-tr-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-tr-v0.3.elf",
+          "github_digest": "sha256:5012babad3770fdc11a54494f53573279a6c15f922c8595c3d07af0f40534884",
+          "path": "ps5-payloads/syslang/syslang-tr-v0.3.elf",
+          "sha256": "5012babad3770fdc11a54494f53573279a6c15f922c8595c3d07af0f40534884",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-uk-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-uk-v0.3.elf",
+          "github_digest": "sha256:e21ef6083a5a347abaf64bfbc2718c054e6f9d6d7c01008f3767b25f3ef714f0",
+          "path": "ps5-payloads/syslang/syslang-uk-v0.3.elf",
+          "sha256": "e21ef6083a5a347abaf64bfbc2718c054e6f9d6d7c01008f3767b25f3ef714f0",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-vi-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-vi-v0.3.elf",
+          "github_digest": "sha256:119218397da425478c41073d7e8180ab6dc01a3b0684dfd9e14fb281a64834f0",
+          "path": "ps5-payloads/syslang/syslang-vi-v0.3.elf",
+          "sha256": "119218397da425478c41073d7e8180ab6dc01a3b0684dfd9e14fb281a64834f0",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-zh-Hans-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-zh-Hans-v0.3.elf",
+          "github_digest": "sha256:9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
+          "path": "ps5-payloads/syslang/syslang-zh-Hans-v0.3.elf",
+          "sha256": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
+          "size": 191840
+        },
+        {
+          "folder": "syslang",
+          "name": "syslang-zh-Hant-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-zh-Hant-v0.3.elf",
+          "github_digest": "sha256:b535d928b3dff1fe113090d5272680478a40722a137cacd682e83efcaba639fe",
+          "path": "ps5-payloads/syslang/syslang-zh-Hant-v0.3.elf",
+          "sha256": "b535d928b3dff1fe113090d5272680478a40722a137cacd682e83efcaba639fe",
+          "size": 191840
+        }
+      ]
+    },
+    {
+      "folder": "ps5upload",
+      "repo": "phantomptr/ps5upload",
+      "tag": "v13.1.44",
+      "name": "v13.1.44",
+      "published_at": "2026-12-19T00:11:17Z",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.44",
+      "assets": [
+        {
+          "folder": "ps5upload",
+          "name": "PS5Upload-13.1.44-mac-arm64.dmg",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-13.1.44-mac-arm64.dmg",
+          "github_digest": "sha256:0f1ec5a7e075cd4759c24da9e3b03a431bf1809b88e17b1866afd57ea3df5a1d",
+          "path": "ps5-payloads/ps5upload/PS5Upload-13.1.44-mac-arm64.dmg",
+          "sha256": "0f1ec5a7e075cd4759c24da9e3b03a431bf1809b88e17b1866afd57ea3df5a1d",
+          "size": 95354048
+        },
+        {
+          "folder": "ps5upload",
+          "name": "ps5upload-13.1.44.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/ps5upload-13.1.44.elf",
+          "github_digest": "sha256:2c3a1c49a16b88475a3eeb3f448a7b9547f493c0d1db16e91b374a7b46ae092f",
+          "path": "ps5-payloads/ps5upload/ps5upload-13.1.44.elf",
+          "sha256": "2c3a1c49a16b88475a3eeb3f448a7b9547f493c0d1db16e91b374a7b46ae092f",
+          "size": 12531264
+        }
+      ]
+    },
+    {
+      "folder": "web-file-manager",
+      "repo": "owendswang/ps5-web-file-manager",
+      "tag": "v1.17",
+      "name": "Resumable transfers. Folder size calculation. USB speed optimization.",
+      "published_at": "2026-12-16T18:42:26Z",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/tag/v1.17",
+      "assets": [
+        {
+          "folder": "web-file-manager",
+          "name": "web-file-mgr-v1.17.elf",
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+          "github_digest": "sha256:0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+          "path": "ps5-payloads/web-file-manager/web-file-mgr-v1.17.elf",
+          "sha256": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+          "size": 1035760
+        },
+        {
+          "folder": "web-file-manager",
+          "name": "wfm-7zip-helper.elf",
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/wfm-7zip-helper.elf",
+          "github_digest": "sha256:61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
+          "path": "ps5-payloads/web-file-manager/wfm-7zip-helper.elf",
+          "sha256": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
+          "size": 1181448
+        }
+      ]
+    },
+    {
+      "folder": "yt-blocker",
+      "repo": "Epinorr/y2jb-update-blocker",
+      "tag": "v1.0.2",
+      "name": "v1.0.2",
+      "published_at": "2026-10-18T15:39:55Z",
+      "url": "https://github.com/Epinorr/y2jb-update-blocker/releases/tag/v1.0.2",
+      "assets": [
+        {
+          "folder": "yt-blocker",
+          "name": "YT-Blocker_v1.0.2.elf",
+          "url": "https://github.com/Epinorr/y2jb-update-blocker/releases/download/v1.0.2/YT-Blocker_v1.0.2.elf",
+          "github_digest": "sha256:6ab006d92685e1ef67f9984549a5d4e8df24f6f59b2452e77c2737be6ed7df5a",
+          "path": "ps5-payloads/yt-blocker/YT-Blocker_v1.0.2.elf",
+          "sha256": "6ab006d92685e1ef67f9984549a5d4e8df24f6f59b2452e77c2737be6ed7df5a",
+          "size": 1372424
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "purpose": "Pinned Sony YouTube package for PS5 firmware 13.60 / Y2JB (USA region)",
+  "source": {
+    "repository": "https://github.com/jamesst20/ps5-y2jb-installer",
+    "path": "pkgs/youtube.json",
+    "retrieved": "2026-12-19",
+    "note": "URLs and hashes come from this upstream manifest; this file only extracts the 13.60 USA build."
+  },
+  "firmware": "13.60",
+  "region": "usa",
+  "title_id": "PPSA01650",
+  "build": "v01.000.030",
+  "base": {
+    "url": "https://gst.prod.dl.playstation.net/gst/prod/00/PPSA01650_00/app/pkg/26/f_4c22a24a4e6a211fedf26a4d8f2b69b5e75494623465d461b68b55b51717ed94/UP4381-PPSA01650_00-YOUTUBESIEA00000.pkg",
+    "download_url": "http://gst.prod.dl.playstation.net/gst/prod/00/PPSA01650_00/app/pkg/26/f_4c22a24a4e6a211fedf26a4d8f2b69b5e75494623465d461b68b55b51717ed94/UP4381-PPSA01650_00-YOUTUBESIEA00000.pkg",
+    "size": 75825152,
+    "sha256": "1bc7d74203db68011a267b81422394ff02218e389c35b979ae22690ab38bd3a0",
+    "filename": "UP4381-PPSA01650_00-YOUTUBESIEA00000.pkg"
+  },
+  "sc": {
+    "url": "https://sgst.prod.dl.playstation.net/sgst/prod/00/PPSA01650_00/app/info/27/f_007bf7912dd87501f2f6ac5bd4c8f640a5314879ad3d561ef1e12c3110a9a207/UP4381-PPSA01650_00-YOUTUBESIEA00000_sc.pkg",
+    "size": 25690112,
+    "sha256": "65b9b067baae372ff4c043807382bd24824d43055fde03fe7ce6147b5c8deea0",
+    "filename": "UP4381-PPSA01650_00-YOUTUBESIEA00000_sc.pkg",
+    "package_digest": "EDF477B20F2BB6852B631297EA5833CE1976879CF429CDC7D80B241564F4CCFC",
+    "title_id": "PPSA01650"
+  },
+  "merged": {
+    "filename": "YouTube-PPSA01650-v01.000.030.pkg",
+    "size": 101515264,
+    "sha256": "eaf0ba5c1063586ccbf76a5b7fbdfeaed45991176460baad87222ab6bf06bb80"
+  }
+}
